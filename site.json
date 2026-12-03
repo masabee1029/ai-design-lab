@@ -1378,5 +1378,332 @@
     "特色の指定の考え方が学べる"
    ]
   ]
+ },
+ "rk_item_aff": "5867408e.a723d753.5867408f.9cd38db5",
+ "rk_items": {
+  "18歳の著作権入門（ちくまプリマー新書）": {
+   "url": "https://item.rakuten.co.jp/book/13022832/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/9283/9784480689283.jpg",
+   "me": 1213310,
+   "item": "17200192"
+  },
+  "1枚デザインの構図とレイアウト": {
+   "url": "https://item.rakuten.co.jp/book/15952720/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2425/9784756252425.jpg",
+   "me": 1213310,
+   "item": "19662894"
+  },
+  "60分でわかる！ 改正個人情報保護法 超入門": {
+   "url": "https://item.rakuten.co.jp/book/17053882/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/7152/9784297127152_1_4.jpg",
+   "me": 1213310,
+   "item": "20592528"
+  },
+  "60分でわかる！ 最新 著作権 超入門": {
+   "url": "https://item.rakuten.co.jp/book/17864703/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2124/9784297142124_1_3.jpg",
+   "me": 1213310,
+   "item": "21259047"
+  },
+  "Canva 基本＆デザインTIPS！ 無限に役立つ使いこなしワザ152": {
+   "url": "https://item.rakuten.co.jp/book/17829461/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1806/9784297141806_1_2.jpg",
+   "me": 1213310,
+   "item": "21226965"
+  },
+  "Canva使い方入門": {
+   "url": "https://item.rakuten.co.jp/book/18498874/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/5372/9784802615372_1_5.jpg",
+   "me": 1213310,
+   "item": "21844037"
+  },
+  "DTP 印刷 デザインの基本": {
+   "url": "https://item.rakuten.co.jp/book/11140701/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3207/9784768303207.jpg",
+   "me": 1213310,
+   "item": "14495416"
+  },
+  "DTP 印刷 デザインの基本（玄光社MOOK）": {
+   "url": "https://item.rakuten.co.jp/book/11140701/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3207/9784768303207.jpg",
+   "me": 1213310,
+   "item": "14495416"
+  },
+  "Illustrator しっかり入門": {
+   "url": "https://item.rakuten.co.jp/book/17952290/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/4286/9784815624286_1_13.jpg",
+   "me": 1213310,
+   "item": "21339511"
+  },
+  "Photoshop しっかり入門": {
+   "url": "https://item.rakuten.co.jp/book/17713029/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/4293/9784815624293_1_5.jpg",
+   "me": 1213310,
+   "item": "21131729"
+  },
+  "SNS×DESIGN 22の法則": {
+   "url": "https://item.rakuten.co.jp/book/17808922/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/4627/9784802614627_1_2.jpg",
+   "me": 1213310,
+   "item": "21210117"
+  },
+  "あるあるレイアウト": {
+   "url": "https://item.rakuten.co.jp/book/16732175/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1434/9784295201434_1_2.jpg",
+   "me": 1213310,
+   "item": "20353814"
+  },
+  "いちばんやさしいデッサン入門": {
+   "url": "https://item.rakuten.co.jp/book/18467347/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3876/9784815623876_1_9.jpg",
+   "me": 1213310,
+   "item": "21815852"
+  },
+  "この一冊で全部わかるセキュリティの基本": {
+   "url": "https://item.rakuten.co.jp/book/18081401/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/9373/9784815629373_1_9.jpg",
+   "me": 1213310,
+   "item": "21469140"
+  },
+  "なるほどデザイン": {
+   "url": "https://item.rakuten.co.jp/book/13318064/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/5174/9784844365174_1_3.jpg",
+   "me": 1213310,
+   "item": "17521544"
+  },
+  "なるほどデザイン 目で見て楽しむデザインの本。": {
+   "url": "https://item.rakuten.co.jp/book/13318064/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/5174/9784844365174_1_3.jpg",
+   "me": 1213310,
+   "item": "17521544"
+  },
+  "はじめての手製本": {
+   "url": "https://item.rakuten.co.jp/book/16554113/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/8604/9784309288604_1_4.jpg",
+   "me": 1213310,
+   "item": "20209312"
+  },
+  "はじめてイラレ": {
+   "url": "https://item.rakuten.co.jp/book/17995537/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0387/9784295020387_1_2.jpg",
+   "me": 1213310,
+   "item": "21378694"
+  },
+  "ほんとに、フォント。": {
+   "url": "https://item.rakuten.co.jp/book/15792443/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2081/9784802612081.jpg",
+   "me": 1213310,
+   "item": "19480860"
+  },
+  "やさしくわかる Canvaデザインの教科書": {
+   "url": "https://item.rakuten.co.jp/book/18332151/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1508/9784297151508_1_31.jpg",
+   "me": 1213310,
+   "item": "21695027"
+  },
+  "サムネイルデザインのきほん": {
+   "url": "https://item.rakuten.co.jp/book/17356528/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/9476/9784798629476_1_2.jpg",
+   "me": 1213310,
+   "item": "20831525"
+  },
+  "ザ・コピーライティング": {
+   "url": "https://item.rakuten.co.jp/book/5839506/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/4531/9784478004531_1_4.jpg",
+   "me": 1213310,
+   "item": "13037039"
+  },
+  "セールスコピー大全": {
+   "url": "https://item.rakuten.co.jp/book/16548160/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2617/9784827212617.jpg",
+   "me": 1213310,
+   "item": "20204980"
+  },
+  "デザインの学校 これからはじめるPhotoshopの本": {
+   "url": "https://item.rakuten.co.jp/book/18518378/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/5278/9784297155278_1_36.jpg",
+   "me": 1213310,
+   "item": "21861339"
+  },
+  "デザインの教科書（講談社現代新書）": {
+   "url": "https://item.rakuten.co.jp/book/11368590/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1241/9784062881241.jpg",
+   "me": 1213310,
+   "item": "15579418"
+  },
+  "ノンデザイナーズ・デザインブック 第4版": {
+   "url": "https://item.rakuten.co.jp/book/14291225/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/5557/9784839955557.jpg",
+   "me": 1213310,
+   "item": "18067035"
+  },
+  "ノンデザイナーズ・デザインブック［第4版］": {
+   "url": "https://item.rakuten.co.jp/book/14291225/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/5557/9784839955557.jpg",
+   "me": 1213310,
+   "item": "18067035"
+  },
+  "プレゼン資料のデザイン図鑑": {
+   "url": "https://item.rakuten.co.jp/book/15832001/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/5870/9784478105870.jpg",
+   "me": 1213310,
+   "item": "19529213"
+  },
+  "ポケット製本図鑑": {
+   "url": "https://item.rakuten.co.jp/book/17547131/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/8146/9784766138146_1_3.jpg",
+   "me": 1213310,
+   "item": "20995846"
+  },
+  "レイアウト・デザインの教科書": {
+   "url": "https://item.rakuten.co.jp/book/15768906/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/7314/9784797397314.jpg",
+   "me": 1213310,
+   "item": "19451674"
+  },
+  "ロゴのつくりかたアイデア帖": {
+   "url": "https://item.rakuten.co.jp/book/16211505/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/8545/9784295008545.jpg",
+   "me": 1213310,
+   "item": "19921504"
+  },
+  "ロゴデザインのコツ": {
+   "url": "https://item.rakuten.co.jp/book/17449373/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2558/9784802512558_1_3.jpg",
+   "me": 1213310,
+   "item": "20910640"
+  },
+  "ロゴデザインの教科書 良質な見本から学べるすぐに使えるアイデア帳": {
+   "url": "https://item.rakuten.co.jp/book/15357488/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/4467/9784797394467.jpg",
+   "me": 1213310,
+   "item": "19012326"
+  },
+  "上手い写真は構図が9割": {
+   "url": "https://item.rakuten.co.jp/book/17373524/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/7181/9784768317181.jpg",
+   "me": 1213310,
+   "item": "20846132"
+  },
+  "世界で一番やさしい資料作りの教科書": {
+   "url": "https://item.rakuten.co.jp/book/16133575/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3942/9784296103942.jpg",
+   "me": 1213310,
+   "item": "19849076"
+  },
+  "伝わるデザインの基本": {
+   "url": "https://item.rakuten.co.jp/book/16656457/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/9850/9784297119850.jpg",
+   "me": 1213310,
+   "item": "20294266"
+  },
+  "入稿データのつくりかた 改訂版": {
+   "url": "https://item.rakuten.co.jp/book/17980746/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/7221/9784295207221_1_3.jpg",
+   "me": 1213310,
+   "item": "21365284"
+  },
+  "冊子&折りパンフの構図とレイアウト": {
+   "url": "https://item.rakuten.co.jp/book/17169882/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/4665/9784756254665_1_2.jpg",
+   "me": 1213310,
+   "item": "20681538"
+  },
+  "図解ポケット 画像生成AIがよくわかる本": {
+   "url": "https://item.rakuten.co.jp/book/17442307/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/8992/9784798068992_1_4.jpg",
+   "me": 1213310,
+   "item": "20904168"
+  },
+  "図解入門ビジネス 最新 個人情報保護法の基本と実務対策がよ～くわかる本": {
+   "url": "https://item.rakuten.co.jp/book/16605721/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3928/9784798063928.jpg",
+   "me": 1213310,
+   "item": "20255085"
+  },
+  "売れるコピーライティング単語帖": {
+   "url": "https://item.rakuten.co.jp/book/17713021/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3081/9784815623081_1_2.jpg",
+   "me": 1213310,
+   "item": "21131732"
+  },
+  "情報セキュリティ読本": {
+   "url": "https://item.rakuten.co.jp/book/18304192/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/6709/9784407366709_1_2.jpg",
+   "me": 1213310,
+   "item": "21671246"
+  },
+  "文字組力": {
+   "url": "https://item.rakuten.co.jp/book/18296067/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1858/9784295021858_1_2.jpg",
+   "me": 1213310,
+   "item": "21674259"
+  },
+  "毎日読みたい365日の広告コピー": {
+   "url": "https://item.rakuten.co.jp/book/15243315/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/4099/9784909044099.jpg",
+   "me": 1213310,
+   "item": "18889152"
+  },
+  "生成AIの法的リスクと対策": {
+   "url": "https://item.rakuten.co.jp/book/18473691/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/9798/9784296209798_1_28.jpg",
+   "me": 1213310,
+   "item": "21821875"
+  },
+  "画像・動画生成AI ComfyUI マスターガイド": {
+   "url": "https://item.rakuten.co.jp/book/18133304/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/8758/9784815628758_1_18.jpg",
+   "me": 1213310,
+   "item": "21539627"
+  },
+  "画像生成AIと著作権について知っておきたい50の質問": {
+   "url": "https://item.rakuten.co.jp/book/17663294/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1179/9784274231179_1_3.jpg",
+   "me": 1213310,
+   "item": "21090722"
+  },
+  "目的別チラシデザイン": {
+   "url": "https://item.rakuten.co.jp/book/3587360/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1853/9784881081853_1_5.jpg",
+   "me": 1213310,
+   "item": "11467400"
+  },
+  "見てわかる、迷わず決まる配色アイデア 3色だけでセンスのいい色": {
+   "url": "https://item.rakuten.co.jp/book/17315011/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/5550/9784295015550_1_2.jpg",
+   "me": 1213310,
+   "item": "20796837"
+  },
+  "配色アイデア手帖 めくって見つける新しいデザインの本": {
+   "url": "https://item.rakuten.co.jp/book/17531867/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/9046/9784815619046_1_8.jpg",
+   "me": 1213310,
+   "item": "20983184"
+  },
+  "配色アイデア手帖 めくって見つける新しいデザインの本［完全保存版］": {
+   "url": "https://item.rakuten.co.jp/book/17531867/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/9046/9784815619046_1_8.jpg",
+   "me": 1213310,
+   "item": "20983184"
+  },
+  "配色アイデア手帖 日本の美しい色と言葉": {
+   "url": "https://item.rakuten.co.jp/book/18048462/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/6778/9784815626778_1_7.jpg",
+   "me": 1213310,
+   "item": "21437956"
+  },
+  "配色デザイン インスピレーションブック": {
+   "url": "https://item.rakuten.co.jp/book/15527663/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1725/9784802611725.jpg",
+   "me": 1213310,
+   "item": "19180495"
+  },
+  "鉛筆デッサン基本の「き」": {
+   "url": "https://item.rakuten.co.jp/book/14677408/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/4212/9784798614212.jpg",
+   "me": 1213310,
+   "item": "18381713"
+  }
  }
 }
