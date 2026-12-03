@@ -56,7 +56,23 @@ def travel_box(q, label):
             '<a class="btn rkt" rel="nofollow sponsored noopener" target="_blank" href="%s">楽天トラベルで宿を探す</a></div>'
             % (e(label), e(travel_link(q))))
 
+# 2026-12-04 本人指示「プロンプトの本は広告を外して、Kindle の自分の本を紹介」:
+# 検索語に「プロンプト」と「本」が入る商品ボタン・おすすめは出さず、代わりに著者の本（site.json の book_box）を出す
+def is_prompt_book(q):
+    return "プロンプト" in q and "本" in q and bool((SITECFG.get("book_box") or {}).get("asin"))
+
+def own_book_url():
+    return "https://www.amazon.co.jp/dp/%s" % SITECFG["book_box"]["asin"] + (("?tag=" + CFG["amazon_tag"]) if CFG.get("amazon_tag") else "")
+
+def own_book_pick():
+    b = SITECFG["book_box"]; e = html.escape
+    return ('<div class="pick"><div><strong>著者の本：%s</strong><span>%s</span></div>'
+            '<a class="btn amz" rel="nofollow sponsored noopener" target="_blank" href="%s">%s</a></div>'
+            % (e(b["title"]), e(b.get("sub", "")), e(own_book_url()), e(b.get("btn", "Amazonで見る（Kindle）"))))
+
 def shop_box(q, label):
+    if is_prompt_book(q):
+        return book_box().replace('class="picks book"', 'class="picks book own-inline"', 1)
     e = html.escape
     return ('<div class="shop"><div class="shop-name">%s%s</div>'
             '<a class="btn amz" rel="nofollow sponsored noopener" target="_blank" href="%s">Amazonで見る</a>'
@@ -97,6 +113,8 @@ def rk_imgs(items):
 def refs_html(q):
     """ボタンの前に出す「参考：人気の商品名」。Amazon で選んだものは Amazon 検索へ、楽天で選んだもの（src: 楽天）は楽天検索へつなぐ。"""
     items = REFS.get(q) or []
+    if (SITECFG.get("book_box") or {}).get("asin"):  # 2026-12-04: 他の人のプロンプトの本は参考にも出さない（著者の本を紹介するため）
+        items = [it for it in items if "プロンプト" not in it["name"]]
     if not items:
         return ""
     e = html.escape
@@ -134,15 +152,20 @@ PICK_BTN = SITECFG.get("pick_btn") or ["Amazon", "楽天"]
 # 記事ごとの商品（2026-11-23 追加）: site.json の article_picks {slug: [[q, 表示名, 一言], ...]} があれば、カテゴリの商品の代わりに使う
 ARTICLE_PICKS = {k: [tuple(x) for x in v] for k, v in SITECFG.get("article_picks", {}).items()}
 
-def picks_box(cat, title, compact=False, slug=None):
+def picks_box(cat, title, compact=False, slug=None, own=True):
     e = html.escape
     lst = ARTICLE_PICKS.get(slug) or PICKS.get(cat, DEFAULT_PICKS)
+    had_pb = any(is_prompt_book(x[0]) for x in lst)
+    lst = [x for x in lst if not is_prompt_book(x[0])]
     items = "".join(
         '<div class="pick"><div><strong>%s</strong><span>%s</span>%s</div>'
         '<a class="btn amz" rel="nofollow sponsored noopener" target="_blank" href="%s">%s</a>'
         '<a class="btn rkt" rel="nofollow sponsored noopener" target="_blank" href="%s">%s</a></div>'
         % (e(label), e(note), refs_html(q), e(amazon_link(q)), e(PICK_BTN[0]), e(rakuten_link(q)), e(PICK_BTN[1]))
         for q, label, note in (lst[:2] if compact else lst))
+    # own_book_everywhere: おすすめ枠の先頭にいつも著者の本を出す（2026-12-04 本人指示「AI無料有料比べにも僕のキンドル本紹介して」）
+    if own and (had_pb or (SITECFG.get("own_book_everywhere") and (SITECFG.get("book_box") or {}).get("asin"))):
+        items = own_book_pick() + items
     foot = '<p class="picks-foot">%s</p>' % e(SITECFG["picks_foot"]) if SITECFG.get("picks_foot") and not compact else ""
     return '<div class="picks"><div class="picks-h">%s</div>%s%s</div>' % (e(title), items, foot)
 
@@ -613,9 +636,9 @@ def build():
             art = toc + art
         k = art.rfind('<h2 id="s%d">' % len(a["toc"])) if a["toc"] else -1
         if k > 0:
-            art = art[:k] + picks_box(cat, SITECFG["picks_title_long"], slug=a["slug"]) + vc_box(cat) + book_box() + art[k:]
+            art = art[:k] + picks_box(cat, SITECFG["picks_title_long"], slug=a["slug"], own=False) + vc_box(cat) + ("" if 'own-inline' in a["body"] else book_box()) + art[k:]
         else:
-            art += picks_box(cat, SITECFG["picks_title_long"], slug=a["slug"]) + vc_box(cat) + book_box()
+            art += picks_box(cat, SITECFG["picks_title_long"], slug=a["slug"], own=False) + vc_box(cat) + ("" if 'own-inline' in a["body"] else book_box())
         cu = "category/%s.html" % cat_slug(cat)
         body = ('%s<article><a class="tag" href="../%s">%s</a><span class="date">%s</span><h1>%s</h1><p class="prline">%s</p>%s'
                 '<div class="lead"><strong>この記事でわかること</strong>%s</div>%s</article>%s%s%s'
