@@ -1748,5 +1748,15 @@
    "me": 1213310,
    "item": "21279940"
   }
- }
+ },
+ "book_box2": {
+  "heading": "著者の本（画像づくりの頼み方を 1 冊に）",
+  "asin": "B0HTX3W3NT",
+  "cover": "book2.jpg",
+  "title": "39歳からのAI画像づくり 資料・チラシ・SNSで今日から使える39のプロンプト",
+  "sub": "ChatGPT・Gemini・Copilot対応／著者 まさび／500円・Kindle Unlimited 対象",
+  "note": "絵が苦手でも、言葉で頼める39の頼み方を1冊にまとめました。作例の画像は載せていない、文字だけの本です。サイトとは別に書き下ろした内容です。",
+  "btn": "Amazonで見る（Kindle）"
+ },
+ "book_main": "book_box2"
 }
