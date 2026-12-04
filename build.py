@@ -61,18 +61,28 @@ def travel_box(q, label):
 def is_prompt_book(q):
     return "プロンプト" in q and "本" in q and bool((SITECFG.get("book_box") or {}).get("asin"))
 
-def own_book_url():
-    return "https://www.amazon.co.jp/dp/%s" % SITECFG["book_box"]["asin"] + (("?tag=" + CFG["amazon_tag"]) if CFG.get("amazon_tag") else "")
+# 2026-12-05 本人指示「画像生成AIのプロンプト本もKindle用に作ろうよ…サイトに掲載させて」: 2 冊目（site.json の book_box2）。
+# 検索語に「画像」が入る所は 2 冊目、それ以外は book_main（既定 book_box＝1 冊目）の本を出す
+def book_for(q=None):
+    b2 = SITECFG.get("book_box2") or {}
+    if q and "画像" in q and b2.get("asin"):
+        return b2
+    m = SITECFG.get(SITECFG.get("book_main", "book_box")) or {}
+    return m if m.get("asin") else (SITECFG.get("book_box") or {})
 
-def own_book_pick():
-    b = SITECFG["book_box"]; e = html.escape
+def own_book_url(b=None):
+    b = b or book_for()
+    return "https://www.amazon.co.jp/dp/%s" % b["asin"] + (("?tag=" + CFG["amazon_tag"]) if CFG.get("amazon_tag") else "")
+
+def own_book_pick(b=None):
+    b = b or book_for(); e = html.escape
     return ('<div class="pick"><div><strong>著者の本：%s</strong><span>%s</span></div>'
             '<a class="btn amz" rel="nofollow sponsored noopener" target="_blank" href="%s">%s</a></div>'
-            % (e(b["title"]), e(b.get("sub", "")), e(own_book_url()), e(b.get("btn", "Amazonで見る（Kindle）"))))
+            % (e(b["title"]), e(b.get("sub", "")), e(own_book_url(b)), e(b.get("btn", "Amazonで見る（Kindle）"))))
 
 def shop_box(q, label):
     if is_prompt_book(q):
-        return book_box().replace('class="picks book"', 'class="picks book own-inline"', 1)
+        return book_box(b=book_for(q)).replace('class="picks book"', 'class="picks book own-inline"', 1)
     e = html.escape
     return ('<div class="shop"><div class="shop-name">%s%s</div>'
             '<a class="btn amz" rel="nofollow sponsored noopener" target="_blank" href="%s">Amazonで見る</a>'
@@ -155,7 +165,8 @@ ARTICLE_PICKS = {k: [tuple(x) for x in v] for k, v in SITECFG.get("article_picks
 def picks_box(cat, title, compact=False, slug=None, own=True):
     e = html.escape
     lst = ARTICLE_PICKS.get(slug) or PICKS.get(cat, DEFAULT_PICKS)
-    had_pb = any(is_prompt_book(x[0]) for x in lst)
+    pb_books = [book_for(x[0]) for x in lst if is_prompt_book(x[0])]
+    had_pb = bool(pb_books)
     lst = [x for x in lst if not is_prompt_book(x[0])]
     items = "".join(
         '<div class="pick"><div><strong>%s</strong><span>%s</span>%s</div>'
@@ -165,7 +176,11 @@ def picks_box(cat, title, compact=False, slug=None, own=True):
         for q, label, note in (lst[:2] if compact else lst))
     # own_book_everywhere: おすすめ枠の先頭にいつも著者の本を出す（2026-12-04 本人指示「AI無料有料比べにも僕のキンドル本紹介して」）
     if own and (had_pb or (SITECFG.get("own_book_everywhere") and (SITECFG.get("book_box") or {}).get("asin"))):
-        items = own_book_pick() + items
+        bs = []
+        for b in ([book_for()] if SITECFG.get("own_book_everywhere") else []) + pb_books:
+            if b not in bs:
+                bs.append(b)
+        items = "".join(own_book_pick(b) for b in bs) + items
     foot = '<p class="picks-foot">%s</p>' % e(SITECFG["picks_foot"]) if SITECFG.get("picks_foot") and not compact else ""
     return '<div class="picks"><div class="picks-h">%s</div>%s%s</div>' % (e(title), items, foot)
 
@@ -192,9 +207,9 @@ def vc_box(cat):
 
 
 # ---------- 著者の本（site.json の book_box。2026-10-25 本人指示「Kindle の本をサイトで紹介」） ----------
-def book_box(up="../"):
+def book_box(up="../", b=None):
     """まとめの前に出す「著者の本」枠。自分の本だと分かる見出しにする（ステマ規制）。本文の転載はしない。"""
-    b = SITECFG.get("book_box")
+    b = b or book_for()
     if not b or not b.get("asin"):
         return ""
     e = html.escape
@@ -202,8 +217,17 @@ def book_box(up="../"):
     img = ('<img class="book-cover" loading="lazy" src="%simg/%s" alt="%s の表紙">' % (up, e(b["cover"]), e(b["title"]))) if b.get("cover") else ""
     return ('<div class="picks book"><div class="picks-h">%s</div><div class="book-row">%s<div class="book-txt"><strong>%s</strong>'
             '<span>%s</span><span class="book-note">%s</span>'
-            '<a class="btn amz" rel="nofollow sponsored noopener" target="_blank" href="%s">%s</a></div></div></div>'
-            % (e(b.get("heading", "著者の本")), img, e(b["title"]), e(b.get("sub", "")), e(b.get("note", "")), e(url), e(b.get("btn", "Amazonで見る（Kindle）"))))
+            '<a class="btn amz" rel="nofollow sponsored noopener" target="_blank" href="%s">%s</a></div></div>%s</div>'
+            % (e(b.get("heading", "著者の本")), img, e(b["title"]), e(b.get("sub", "")), e(b.get("note", "")), e(url), e(b.get("btn", "Amazonで見る（Kindle）")), book_also(b)))
+
+def book_also(b):
+    """本の枠の下に、同じ著者のもう 1 冊を 1 行で出す（2 冊とも asin がある時だけ）。"""
+    o = next((x for x in (SITECFG.get("book_box"), SITECFG.get("book_box2")) if x and x.get("asin") and x is not b), None)
+    if not o:
+        return ""
+    e = html.escape
+    return ('<p class="book-also">同じ著者の本：<a rel="nofollow sponsored noopener" target="_blank" href="%s">%s</a>（Kindle）</p>'
+            % (e(own_book_url(o)), e(o["title"])))
 
 # ---------- Markdown（簡易） ----------
 def inline(s):
@@ -431,7 +455,7 @@ code{background:var(--card);border:1px solid var(--line);border-radius:4px;paddi
 .author p{margin:4px 0 0;color:var(--muted)}
 .related{margin-top:24px}
 .book .book-row{display:flex;gap:14px;align-items:flex-start;padding-top:8px}.book-cover{width:96px;flex:0 0 96px;border-radius:6px;box-shadow:0 2px 8px rgba(0,0,0,.2)}
-.book-txt{flex:1 1 200px}.book-txt span{display:block;font-size:13px;color:var(--muted);margin:2px 0}.book-txt .book-note{font-size:12.5px}.book-txt .btn{margin-top:8px}
+.book-txt{flex:1 1 200px}.book-txt span{display:block;font-size:13px;color:var(--muted);margin:2px 0}.book-txt .book-note{font-size:12.5px}.book-also{font-size:12.5px;color:var(--muted);margin:10px 0 0}.book-txt .btn{margin-top:8px}
 .next{background:var(--soft);border:2px dashed var(--accent2);border-radius:12px;padding:14px 18px;margin:32px 0 8px}
 .next-h{font-weight:800;color:var(--accent)}.next p{margin:6px 0 0}
 aside .box{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin-bottom:20px;font-size:14px}
