@@ -728,18 +728,6 @@
    "banner_html": "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BELTL+7QNN6+5J4W+6DZBL\" rel=\"nofollow\">\n<img border=\"0\" width=\"300\" height=\"250\" alt=\"\" src=\"https://www27.a8.net/svt/bgt?aid=261021945013&wid=001&eno=01&mid=s00000025808001073000&mc=1\"></a>\n<img border=\"0\" width=\"1\" height=\"1\" src=\"https://www14.a8.net/0.gif?a8mat=4BELTL+7QNN6+5J4W+6DZBL\" alt=\"\">"
   },
   {
-   "name": "GMKtec（ミニPC）",
-   "note": "机に置ける小さなPCで、AI作業の場所を作れる",
-   "btn": "公式ストアを見る",
-   "cats": [
-    "道具"
-   ],
-   "asp": "a8",
-   "url": "https://px.a8.net/svt/ejp?a8mat=4BENDR+7QNN6+5W12+5YRHE",
-   "beacon": "https://www10.a8.net/0.gif?a8mat=4BENDR+7QNN6+5W12+5YRHE",
-   "banner_html": "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BENDR+7QNN6+5W12+5ZU29\" rel=\"nofollow\">\n<img border=\"0\" width=\"300\" height=\"250\" alt=\"\" src=\"https://www28.a8.net/svt/bgt?aid=261023967013&wid=001&eno=01&mid=s00000027479001007000&mc=1\"></a>\n<img border=\"0\" width=\"1\" height=\"1\" src=\"https://www17.a8.net/0.gif?a8mat=4BENDR+7QNN6+5W12+5ZU29\" alt=\"\">"
-  },
-  {
    "name": "Qualit（中古パソコン）",
    "note": "12か月保証つきの中古PCで、作業用の1台をそろえる",
    "btn": "中古PCを見る",
@@ -762,18 +750,6 @@
    "url": "https://px.a8.net/svt/ejp?a8mat=4BENDQ+GIS242+50+5SIUWY",
    "beacon": "https://www14.a8.net/0.gif?a8mat=4BENDQ+GIS242+50+5SIUWY",
    "banner_html": "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BENDQ+GIS242+50+5SPXJL\" rel=\"nofollow\">\n<img border=\"0\" width=\"336\" height=\"280\" alt=\"\" src=\"https://www26.a8.net/svt/bgt?aid=261023966999&wid=001&eno=01&mid=s00000000018035057000&mc=1\"></a>\n<img border=\"0\" width=\"1\" height=\"1\" src=\"https://www12.a8.net/0.gif?a8mat=4BENDQ+GIS242+50+5SPXJL\" alt=\"\">"
-  },
-  {
-   "name": "Lenovo（レノボ）公式オンラインストア",
-   "note": "AI作業にも使えるノートPCを、メーカー直販で比べられる",
-   "btn": "公式ストアを見る",
-   "cats": [
-    "道具",
-    "作り方"
-   ],
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3785433&pid=892731785&vc_url=https%3A%2F%2Fwww.lenovo.com%2Fjp%2Fja%2F%3Fcid%3Djp%3Aaffiliate%3Adsry7f",
-   "beacon": "https://ad.jp.ap.valuecommerce.com/servlet/gifbanner?sid=3785433&pid=892731785",
-   "banner_html": "<a href=\"//ck.jp.ap.valuecommerce.com/servlet/referral?sid=3785433&pid=892765762\" rel=\"nofollow\"><img src=\"//ad.jp.ap.valuecommerce.com/servlet/gifbanner?sid=3785433&pid=892765762\" border=\"0\"></a>"
   },
   {
    "name": "Audible（オーディブル）",
@@ -1810,5 +1786,210 @@
   "note": "絵が苦手でも、言葉で頼める39の頼み方を1冊にまとめました。作例の画像は載せていない、文字だけの本です。サイトとは別に書き下ろした内容です。",
   "btn": "Amazonで見る（Kindle）"
  },
- "book_main": "book_box2"
+ "book_main": "book_box2",
+ "ads_off": [
+  {
+   "name": "GMKtec（ミニPC）",
+   "note": "机に置ける小さなPCで、AI作業の場所を作れる",
+   "btn": "公式ストアを見る",
+   "cats": [
+    "道具"
+   ],
+   "asp": "a8",
+   "url": "https://px.a8.net/svt/ejp?a8mat=4BENDR+7QNN6+5W12+5YRHE",
+   "beacon": "https://www10.a8.net/0.gif?a8mat=4BENDR+7QNN6+5W12+5YRHE",
+   "banner_html": "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BENDR+7QNN6+5W12+5ZU29\" rel=\"nofollow\">\n<img border=\"0\" width=\"300\" height=\"250\" alt=\"\" src=\"https://www28.a8.net/svt/bgt?aid=261023967013&wid=001&eno=01&mid=s00000027479001007000&mc=1\"></a>\n<img border=\"0\" width=\"1\" height=\"1\" src=\"https://www17.a8.net/0.gif?a8mat=4BENDR+7QNN6+5W12+5ZU29\" alt=\"\">"
+  },
+  {
+   "name": "Lenovo（レノボ）公式オンラインストア",
+   "note": "AI作業にも使えるノートPCを、メーカー直販で比べられる",
+   "btn": "公式ストアを見る",
+   "cats": [
+    "道具",
+    "作り方"
+   ],
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3785433&pid=892731785&vc_url=https%3A%2F%2Fwww.lenovo.com%2Fjp%2Fja%2F%3Fcid%3Djp%3Aaffiliate%3Adsry7f",
+   "beacon": "https://ad.jp.ap.valuecommerce.com/servlet/gifbanner?sid=3785433&pid=892731785",
+   "banner_html": "<a href=\"//ck.jp.ap.valuecommerce.com/servlet/referral?sid=3785433&pid=892765762\" rel=\"nofollow\"><img src=\"//ad.jp.ap.valuecommerce.com/servlet/gifbanner?sid=3785433&pid=892765762\" border=\"0\"></a>"
+  }
+ ],
+ "ad_map": {
+  "ai-a4-one-page-summary": [
+   "MiriCanvas（AIプレゼン）"
+  ],
+  "ai-background-whitespace-flyer": [
+   "ConoHa AI Canvas"
+  ],
+  "ai-business-card-print": [
+   "紀伊國屋書店ウェブストア",
+   "Fujisan.co.jp（雑誌）"
+  ],
+  "ai-composition-prompt": [
+   "ConoHa AI Canvas"
+  ],
+  "ai-copywriting-prompts": [
+   "紀伊國屋書店ウェブストア",
+   "Audible（オーディブル）"
+  ],
+  "ai-figure-style-image-prompt": [
+   "ConoHa AI Canvas"
+  ],
+  "ai-file-open-in-canva": [],
+  "ai-image-aspect-ratio-sns-sizes": [
+   "ConoHa AI Canvas"
+  ],
+  "ai-image-copyright": [
+   "紀伊國屋書店ウェブストア"
+  ],
+  "ai-image-defamation-flame": [
+   "紀伊國屋書店ウェブストア"
+  ],
+  "ai-image-face-distortion-fix": [
+   "ConoHa AI Canvas"
+  ],
+  "ai-image-personal-info-upload-check": [
+   "紀伊國屋書店ウェブストア"
+  ],
+  "ai-image-rough-to-finish": [
+   "ConoHa AI Canvas"
+  ],
+  "ai-image-text-garbled-fix": [
+   "ConoHa AI Canvas"
+  ],
+  "ai-image-upscale-bgremove": [
+   "ConoHa AI Canvas"
+  ],
+  "ai-logo-howto": [
+   "ConoHa AI Canvas"
+  ],
+  "bleed-and-trim-marks-basics": [
+   "紀伊國屋書店ウェブストア",
+   "Fujisan.co.jp（雑誌）"
+  ],
+  "bookbinding-types-for-designers": [
+   "紀伊國屋書店ウェブストア",
+   "Fujisan.co.jp（雑誌）"
+  ],
+  "canva-ai-credit-notation": [
+   "紀伊國屋書店ウェブストア"
+  ],
+  "canva-ai-image-commercial-use": [
+   "紀伊國屋書店ウェブストア"
+  ],
+  "canva-ai-photo-edit": [],
+  "canva-ai-poster-readable-layout": [
+   "紀伊國屋書店ウェブストア",
+   "Fujisan.co.jp（雑誌）"
+  ],
+  "canva-ai-slides-prompt": [
+   "MiriCanvas（AIプレゼン）"
+  ],
+  "canva-ai-sns-image": [
+   "ConoHa AI Canvas"
+  ],
+  "chatgpt-flyer-copy-structure-prompt": [
+   "紀伊國屋書店ウェブストア",
+   "Audible（オーディブル）"
+  ],
+  "color-palette-ai": [
+   "インターネット・アカデミー（AI・Webデザインのスクール）",
+   "紀伊國屋書店ウェブストア",
+   "Fujisan.co.jp（雑誌）"
+  ],
+  "design-books-beginner": [
+   "紀伊國屋書店ウェブストア",
+   "Fujisan.co.jp（雑誌）",
+   "Audible（オーディブル）"
+  ],
+  "emboss-deboss-blind-data": [
+   "紀伊國屋書店ウェブストア",
+   "Fujisan.co.jp（雑誌）"
+  ],
+  "foil-stamping-basics": [
+   "紀伊國屋書店ウェブストア",
+   "Fujisan.co.jp（雑誌）"
+  ],
+  "font-basics-free-commercial": [
+   "インターネット・アカデミー（AI・Webデザインのスクール）",
+   "紀伊國屋書店ウェブストア",
+   "Fujisan.co.jp（雑誌）"
+  ],
+  "image-prompt-basics": [
+   "ConoHa AI Canvas"
+  ],
+  "image-resolution-350dpi": [
+   "紀伊國屋書店ウェブストア",
+   "Fujisan.co.jp（雑誌）"
+  ],
+  "instagram-carousel-ai-template": [
+   "ConoHa AI Canvas"
+  ],
+  "negative-prompt-basics": [
+   "ConoHa AI Canvas"
+  ],
+  "notebooklm-slides-canva-finish": [
+   "MiriCanvas（AIプレゼン）"
+  ],
+  "overprint-knockout-basics": [
+   "紀伊國屋書店ウェブストア",
+   "Fujisan.co.jp（雑誌）"
+  ],
+  "pc-tablet-for-ai-design": [
+   "Qualit（中古パソコン）"
+  ],
+  "poster-study-observation": [
+   "インターネット・アカデミー（AI・Webデザインのスクール）",
+   "紀伊國屋書店ウェブストア",
+   "Fujisan.co.jp（雑誌）"
+  ],
+  "pp-coating-gloss-matte": [
+   "紀伊國屋書店ウェブストア",
+   "Fujisan.co.jp（雑誌）"
+  ],
+  "print-basics-for-designers": [
+   "紀伊國屋書店ウェブストア",
+   "Fujisan.co.jp（雑誌）"
+  ],
+  "print-color-dull-rgb-cmyk": [
+   "紀伊國屋書店ウェブストア",
+   "Fujisan.co.jp（雑誌）"
+  ],
+  "print-ready-flyer": [
+   "紀伊國屋書店ウェブストア",
+   "Fujisan.co.jp（雑誌）"
+  ],
+  "printing-paper-types-weight": [
+   "紀伊國屋書店ウェブストア",
+   "Fujisan.co.jp（雑誌）"
+  ],
+  "printing-press-types": [
+   "紀伊國屋書店ウェブストア",
+   "Fujisan.co.jp（雑誌）"
+  ],
+  "rich-black-vs-k100": [
+   "紀伊國屋書店ウェブストア",
+   "Fujisan.co.jp（雑誌）"
+  ],
+  "spot-color-dic-pantone-vs-cmyk": [
+   "紀伊國屋書店ウェブストア",
+   "Fujisan.co.jp（雑誌）"
+  ],
+  "surface-finishing-types": [
+   "紀伊國屋書店ウェブストア",
+   "Fujisan.co.jp（雑誌）"
+  ],
+  "uv-spot-coating-basics": [
+   "紀伊國屋書店ウェブストア",
+   "Fujisan.co.jp（雑誌）"
+  ],
+  "whitespace-design-basics": [
+   "インターネット・アカデミー（AI・Webデザインのスクール）",
+   "紀伊國屋書店ウェブストア",
+   "Fujisan.co.jp（雑誌）"
+  ],
+  "youtube-thumbnail-ai": [
+   "ConoHa AI Canvas"
+  ]
+ },
+ "_ad_map_note": "記事ごとに出す広告（name をそのまま、出す順）。[] は出さない。新しい記事を足したら必ず 1 行足す。選び方: 読む人の困りごとを、その広告が解くか。もう持っている物・お金を減らしたい人への買い物・心配を増やす物は出さない"
 }
